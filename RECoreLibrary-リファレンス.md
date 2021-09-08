@@ -143,11 +143,12 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
 
   `set_drive_pwm` 回転速度を255 ～ 0 ～ -255で指定します。
 
-  ​	正の値で正転方向に、負の値で逆転方向に電流を流します。
+  正の値で正転方向に、負の値で逆転方向に電流を流します。
 
   
 
 - `void RECoreMotorDriverLibrary::setSteppingSpeed(uint8_t set_driver_unit, uint16_t set_motor_speed, bool dir)`
+  
   ステッピングモードで使用します。
 
   ステッピングモーターの回転速度を指定し、モーターを回転させる関数です。モーターは指定した速度で回転し続けます。
