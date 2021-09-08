@@ -30,23 +30,23 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
 モータードライバー関連のライブラリです。
 
 - `void RECoreMotorDriverLibrary::setMotorType(uint8_t set_driver_unit, uint8_t set_motor_type_num, uint16_t stm_steps = 200)`
-
+  
   モーター種別を設定します。
-
+  
   `set_driver_unit` 設定するドライバーユニットを指定します。
   > `MOTOR_UNIT_A`または0でユニットAを、`MOTOR_UNIT_B`または1でユニットBを指定します。
-
+  
   `set_motor_type_num` 設定するモータータイプを指定します。
   >`SINGLE_DC`または0 シングルモードを指定します。`PARALLEL_DC`または1 パラレルモードを指定します。STEPPING`または2 ステッピングモードを指定します。
-
+  
   `stm_steps` ステッピングモーターの、一回転あたりのステップ数を指定します。**ステッピングモーターを指定したときのみ使用します。**
-
+  
   指定しなかった場合200ステップが自動で適用されます。
-
-<br>
-
+  
+  <br>
+  
   **例:シングルモードで設定する場合。**
-
+  
   `setMotorType(MOTOR_UNIT_A,SINGLE_DC);`
 
 <br>
@@ -56,9 +56,9 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
   モータードライバーの電流制限値を設定します。**この設定は全ユニット共通です。**
 
   `set_motor_current` 電流制限の設定値を**mA**で指定します。  
-
-<br>
-
+  
+  <br>
+  
   **例:電流制限値を500mAで設定する場合**
 
   `setMotorCurrent(500);`
