@@ -164,7 +164,6 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
 
   `dir`モーターの回転方向を`Ture`または`False`で指定します。
 
-  ​	
 
 - `void RECoreMotorDriverLibrary::setSteppingSteps(uint8_t set_driver_unit, uint16_t set_motor_speed, int32_t set_step_count)`
 
