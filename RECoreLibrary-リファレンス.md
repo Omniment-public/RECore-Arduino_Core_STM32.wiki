@@ -28,7 +28,7 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
 
 モーター種別を設定します。
 
--- `set_driver_unit` 設定するドライバーユニットを指定します。
+   - `set_driver_unit` 設定するドライバーユニットを指定します。
 
 `MOTOR_UNIT_A`または0でユニットAを、`MOTOR_UNIT_B`または1でユニットBを指定します。
 
