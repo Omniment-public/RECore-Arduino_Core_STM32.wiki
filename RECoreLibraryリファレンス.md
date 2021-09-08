@@ -1,4 +1,4 @@
-# RECore Library
+# RECore Library 概要
 
 RECore Libraryは、RECoreの各種機能のためのライブラリです。
 ライブラリは以下で構成されています。
@@ -9,3 +9,5 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
    - 内蔵しているIMU(LSM6)のライブラリ
 - RECoreAuxFuncLibrary
    - 内蔵している補助機能(電源電圧測定など)
+
+# RECoreMotorDriverLibrary
