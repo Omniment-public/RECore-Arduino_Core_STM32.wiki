@@ -13,5 +13,5 @@ RECore Arduino Core STM32は、[ArduinoCoreSTM32](https://github.com/stm32duino/
 
 # ライブラリ
 
-ライブラリリファレンスはこちらです。
+ライブラリリファレンスは[こちら](https://github.com/Omniment-public/RECore-Arduino_Core_STM32/wiki/RECoreLibrary-%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)です。
 
