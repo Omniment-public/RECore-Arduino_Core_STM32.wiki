@@ -42,8 +42,6 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
 
   `setMotorType(MOTOR_UNIT_A,SINGLE_DC);`
 
-  
-
 - `void RECoreMotorDriverLibrary::setMotorCurrent(uint16_t set_motor_current)`
 
   モータードライバーの電流制限値を設定します。**この設定は全ユニット共通です。**
@@ -53,7 +51,7 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
   **例:電流制限値を500mAで設定する場合**
 
   `setMotorCurrent(500);`
-
+<br>
 - `void RECoreMotorDriverLibrary::setBrakeMode(uint8_t set_motor_num, uint8_t set_brake_type)`
 
   モータードライバーのブレーキモードを設定します。通常は自動でブレーキモードが設定されています。
