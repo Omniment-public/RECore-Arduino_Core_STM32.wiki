@@ -47,6 +47,8 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
 
   `setMotorType(MOTOR_UNIT_A,SINGLE_DC);`
 
+<br>
+
 - `void RECoreMotorDriverLibrary::setMotorCurrent(uint16_t set_motor_current)`
 
   モータードライバーの電流制限値を設定します。**この設定は全ユニット共通です。**
