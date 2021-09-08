@@ -42,6 +42,8 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
 
   `setMotorType(MOTOR_UNIT_A,SINGLE_DC);`
 
+<br>
+
 - `void RECoreMotorDriverLibrary::setMotorCurrent(uint16_t set_motor_current)`
 
   モータードライバーの電流制限値を設定します。**この設定は全ユニット共通です。**
@@ -50,8 +52,9 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
 
   **例:電流制限値を500mAで設定する場合**
 
-  `setMotorCurrent(500);`  
-    
+  `setMotorCurrent(500);`
+
+<br>
 
 - `void RECoreMotorDriverLibrary::setBrakeMode(uint8_t set_motor_num, uint8_t set_brake_type)`
 
@@ -65,6 +68,8 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
   ​  >`COAST`または0 で「滑走モード」を設定します。
     ​>`BRAKE`または1 で「ブレーキモード」を設定します。
 
+<br>
+
 - `void RECoreMotorDriverLibrary::setMotorSpeed(uint8_t set_motor_num, float set_motor_speed)`
 
   モーターの回転スピードの設定を行い、モーターを回転させます。
@@ -76,7 +81,7 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
   `set_motor_speed` 回転速度を1.0 ～ 0 ～ -1.0の範囲で指定します。
   >正の値で正転方向に、負の値で逆転方向に電流を流します。
 
-
+<br>
 
 - `void RECoreMotorDriverLibrary::setDrivePwm(uint8_t set_motor_num, int set_drive_pwm)`
 
@@ -88,6 +93,8 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
 
   `set_drive_pwm` 回転速度を255 ～ 0 ～ -255で指定します。
   >正の値で正転方向に、負の値で逆転方向に電流を流します。
+
+<br>
 
 - `void RECoreMotorDriverLibrary::presetMotorSpeed(uint8_t set_motor_num, float set_motor_speed)`
 
@@ -102,7 +109,7 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
   `set_motor_speed` 回転速度を1.0 ～ 0 ～ -1.0の範囲で指定します。
   >正の値で正転方向に、負の値で逆転方向に電流を流します。
 
-
+<br>
 
 - `void RECoreMotorDriverLibrary::presetDrivePwm(uint8_t set_motor_num, int set_drive_pwm)`
 
@@ -117,6 +124,8 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
   `set_drive_pwm` 回転速度を255 ～ 0 ～ -255で指定します。
   >正の値で正転方向に、負の値で逆転方向に電流を流します。
 
+<br>
+
 - `void RECoreMotorDriverLibrary::setSteppingSpeed(uint8_t set_driver_unit, uint16_t set_motor_speed, bool dir)`
   
   ステッピングモードで使用します。
@@ -130,6 +139,8 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
   >回転速度をmin<sup>-1</sup>(rpm)で指定します。
 
   `dir`モーターの回転方向を`Ture`または`False`で指定します。
+
+<br>
 
 - `void RECoreMotorDriverLibrary::setSteppingSteps(uint8_t set_driver_unit, uint16_t set_motor_speed, int32_t set_step_count)`
 
@@ -146,6 +157,8 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
   `set_step_count`  回転させたいステップ数を指定します。
   >ステップ数を指定します。正の値を指定すると正回転し、負の値を指定すると逆回転します。
 
+<br>
+
 - `void RECoreMotorDriverLibrary::runMotor(uint8_t set_motor_num = 0)`
 
   モーターを回転させます。
@@ -153,6 +166,8 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
   シングル・パラレルモードのみ使用できます。
 
   `set_motor_num` 設定したいモーター番号を0～3で指定します。
+
+<br>
 
 - `void RECoreMotorDriverLibrary::stopMotor(uint8_t set_motor_num = 0)`
 
@@ -162,6 +177,8 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
 
   `set_motor_num` 設定したいモーター番号を0～3で指定します。
 
+<br>
+
 - `bool RECoreMotorDriverLibrary::getMotorFault()`
 
   モータードライバーの保護機能ステータスを取得します。すべてのモータードライバーのステータスが共通で取得されます。
@@ -169,6 +186,8 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
   `True` モータードライバーは正常です。
 
   `Fault` モータードライバーで何らかの異常が発生しています。
+
+<br>
 
 - `void RECoreMotorDriverLibrary::setSleep(bool pin_state)`
 
