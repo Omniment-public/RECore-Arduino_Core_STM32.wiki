@@ -50,9 +50,7 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
 
   **例:電流制限値を500mAで設定する場合**
 
-  `setMotorCurrent(500);`
-
-<br>
+  `setMotorCurrent(500);`  
 
 - `void RECoreMotorDriverLibrary::setBrakeMode(uint8_t set_motor_num, uint8_t set_brake_type)`
 
