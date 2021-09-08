@@ -38,11 +38,9 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
 
   指定しなかった場合200ステップが自動で適用されます。
 
-
-  例:シングルモードで設定する場合。
+  **例:シングルモードで設定する場合。**
 
   `setMotorType(MOTOR_UNIT_A,SINGLE_DC);`
-
 
 - `void RECoreMotorDriverLibrary::setMotorCurrent(uint16_t set_motor_current)`
 
@@ -50,8 +48,7 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
 
   `set_motor_current` 電流制限の設定値を**mA**で指定します。
 
-
-  例:電流制限値を500mAで設定する場合
+  **例:電流制限値を500mAで設定する場合**
 
   `setMotorCurrent(500);`
 
