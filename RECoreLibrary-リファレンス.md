@@ -44,8 +44,6 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
 
   `setMotorType(MOTOR_UNIT_A,SINGLE_DC);`
 
-  
-
 
 - `void RECoreMotorDriverLibrary::setMotorCurrent(uint16_t set_motor_current)`
 
@@ -79,6 +77,7 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
 
   
 
+
 - `void RECoreMotorDriverLibrary::setMotorSpeed(uint8_t set_motor_num, float set_motor_speed)`
 
   モーターの回転スピードの設定を行い、モーターを回転させます。
@@ -93,7 +92,7 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
 
   ​	正の値で正転方向に、負の値で逆転方向に電流を流します。
 
-  
+
 
 - `void RECoreMotorDriverLibrary::setDrivePwm(uint8_t set_motor_num, int set_drive_pwm)`
 
