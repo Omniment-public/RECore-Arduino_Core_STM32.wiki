@@ -24,13 +24,13 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
 
 モータードライバー関連のライブラリです。
 
-* `void RECoreMotorDriverLibrary::setMotorType(uint8_t set_driver_unit, uint8_t set_motor_type_num, uint16_t stm_steps = 200)`
+- `void RECoreMotorDriverLibrary::setMotorType(uint8_t set_driver_unit, uint8_t set_motor_type_num, uint16_t stm_steps = 200)`
 
   モーター種別を設定します。
 
   `set_driver_unit` 設定するドライバーユニットを指定します。
     
-    `MOTOR_UNIT_A`または0でユニットAを、`MOTOR_UNIT_B`または1でユニットBを指定します。
+  > `MOTOR_UNIT_A`または0でユニットAを、`MOTOR_UNIT_B`または1でユニットBを指定します。
 
   `set_motor_type_num` 設定するモータータイプを指定します。
 
