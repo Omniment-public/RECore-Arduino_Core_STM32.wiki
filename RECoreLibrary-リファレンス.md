@@ -23,7 +23,7 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
 
 `RECoreLibrary recore`
 
-# API
+# ライブラリAPI
 
 ## RECoreMotorDriverLibrary
 
