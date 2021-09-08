@@ -4,10 +4,15 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
 ライブラリは以下で構成されています。
 
 - RECoreMotorDriverLibrary
+
   - モータードライバーライブラリ
+
 - RECoreLSM6Library
+
   - 内蔵しているIMU(LSM6)のライブラリ
+
 - RECoreAuxFuncLibrary
+
   - 内蔵している補助機能(電源電圧測定など)
 
 # ライブラリの宣言
@@ -41,8 +46,6 @@ RECore Libraryは、RECoreの各種機能のためのライブラリです。
   **例:シングルモードで設定する場合。**
 
   `setMotorType(MOTOR_UNIT_A,SINGLE_DC);`
-
-<br>
 
 - `void RECoreMotorDriverLibrary::setMotorCurrent(uint16_t set_motor_current)`
 
